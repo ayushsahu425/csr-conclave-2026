@@ -10,7 +10,7 @@ const QUICK = [
   ['Speakers', '/#speakers'],
   ['Team', '/team'],
   ['CSR Projects', '/#projects'],
-  ['Sponsorship', '/#sponsorship'],
+  // ['Sponsorship', '/#sponsorship'],
   ['Venue', '/#venue'],
   ['FAQs', '/#faq'],
 ];

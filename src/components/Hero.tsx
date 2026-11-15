@@ -90,6 +90,9 @@ function Countdown() {
   );
 }
 
+// Set to true to show the "Become a Sponsor" button again
+const SHOW_SPONSOR_BUTTON = false;
+
 export default function Hero({ onOpenRegister, onOpenSponsor }: HeroProps) {
   const [statsRef, statsInView] = useInView<HTMLDivElement>();
 
@@ -157,9 +160,11 @@ export default function Hero({ onOpenRegister, onOpenSponsor }: HeroProps) {
                 Register as Delegate
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </button>
-              <button onClick={onOpenSponsor} className="btn-outline-light !px-7 !py-3.5">
-                Become a Sponsor
-              </button>
+              {SHOW_SPONSOR_BUTTON && (
+                <button onClick={onOpenSponsor} className="btn-outline-light !px-7 !py-3.5">
+                  Become a Sponsor
+                </button>
+              )}
             </div>
           </div>
 

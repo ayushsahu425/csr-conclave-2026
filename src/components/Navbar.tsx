@@ -16,7 +16,7 @@ const LINKS = [
   { id: 'speakers', label: 'Speakers' },
   { id: 'team', label: 'Team' },
   { id: 'projects', label: 'Projects' },
-  { id: 'sponsorship', label: 'Sponsorship' },
+  // { id: 'sponsorship', label: 'Sponsorship' },
   { id: 'venue', label: 'Venue' },
 ];
 

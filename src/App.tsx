@@ -8,7 +8,7 @@ import Timeline from './components/Timeline';
 import Agenda from './components/Agenda';
 import Speakers from './components/Speakers';
 import Projects from './components/Projects';
-import Sponsorship from './components/Sponsorship';
+// import Sponsorship from './components/Sponsorship';
 import Venue from './components/Venue';
 import Faq from './components/Faq';
 import Footer from './components/Footer';
@@ -57,7 +57,7 @@ export default function App() {
             <Agenda />
             <Speakers onSelectSpeaker={setSelectedSpeaker} />
             <Projects onSelectProject={setSelectedProject} />
-            <Sponsorship onOpenSponsor={openSponsor} />
+            {/* <Sponsorship onOpenSponsor={openSponsor} /> */}
             <Venue />
             <Faq />
           </>
