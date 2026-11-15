@@ -498,8 +498,8 @@ export const FAQS = [
     a: 'Schedule VII of the Companies Act, 2013 includes eligible CSR activities involving research and development and contributions to qualifying institutions. Please contact the Office of Alumni Affairs to discuss a proposed partnership and confirm its compliance requirements.',
   },
   {
-    q: 'How can my organisation fund a project or sponsor the event?',
-    a: 'Write to centenary@iitism.ac.in. The Office of Alumni Affairs will share project details and sponsorship options.',
+    q: 'How can my organisation fund a project ?',
+    a: 'Write to centenary@iitism.ac.in. The Office of Alumni Affairs will share project details.',
   },
   {
     q: 'Where is the venue?',
