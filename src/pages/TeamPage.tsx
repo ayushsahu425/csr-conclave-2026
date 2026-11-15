@@ -574,7 +574,7 @@ export default function TeamPage() {
                 </h3>
               </div>
               <div className="mx-auto grid max-w-[900px] grid-cols-1 gap-4 sm:grid-cols-3 xl:gap-5">
-                <OfficialCard member={{ name: 'Prof. Sukumar Mishra', role: 'Chief Patron', photo: '/speakers/sukumar-mishra.png', description: 'Institutional leadership and guidance.' }} />
+                <OfficialCard member={{ name: 'Prof. Sukumar Mishra', role: 'Chief Patron', photo: '/speakers/sukumar-mishra.webp', description: 'Institutional leadership and guidance.' }} />
                 <OfficialCard member={{ name: 'Prof. Sarat Kumar Das', role: 'Patron',photo: '/team/sarat-kumar-das.webp',  description: 'Guidance and support for the Conclave.' }} />
                 <OfficialCard member={{ name: 'Shri Prabodh Pandey', role: 'Advisor',photo: '/team/prabodh-pandey.webp', description: 'Strategic direction and mentorship.' }} />
               </div>
