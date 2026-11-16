@@ -344,20 +344,6 @@ export const PROJECTS_DATA: CSRProject[] = [
     id: 'prj-03',
     code: 'PRJ-03',
     kind: 'CSR Project',
-    title: 'Bahumulya Nutrition – Innovative Wellness Formulations',
-    description:
-      'A health and wellness venture developing formulations for daily supplementation, with a focus on commercial production and building a scalable wellness brand.',
-    support: '₹45 lakh',
-    supportNote: 'Grant funding',
-    // scheduleVII: 'CSR eligibility and applicable category to be verified',
-    duration: '12 months',
-    proponent: 'Antaka Global Private Limited',
-    proponentLocation: 'Jamshedpur, Jharkhand',
-  },
-  {
-    id: 'prj-04',
-    code: 'PRJ-04',
-    kind: 'CSR Project',
     title: 'JHARSHILP – Jute & Bamboo Livelihood Centre',
     description:
       'A women-led livelihood initiative empowering local women through traditional jute and bamboo craft skills, product development and entrepreneurship.',
@@ -368,6 +354,20 @@ export const PROJECTS_DATA: CSRProject[] = [
     duration: '12 months',
     proponent: 'Jharshilp Mahila Vikas Sahyog Samiti',
     proponentLocation: 'ACIC IIT (ISM) Foundation, Belgaria, Dhanbad',
+  },
+  {
+    id: 'prj-04',
+    code: 'PRJ-04',
+    kind: 'CSR Project',
+    title: 'Bahumulya Nutrition – Innovative Wellness Formulations',
+    description:
+      'A health and wellness venture developing formulations for daily supplementation, with a focus on commercial production and building a scalable wellness brand.',
+    support: '₹45 lakh',
+    supportNote: 'Grant funding',
+    // scheduleVII: 'CSR eligibility and applicable category to be verified',
+    duration: '12 months',
+    proponent: 'Antaka Global Private Limited',
+    proponentLocation: 'Jamshedpur, Jharkhand',
   },
 ];
 
