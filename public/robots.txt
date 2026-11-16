@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://csrconclave.netlify.app/sitemap.xml
+Sitemap: https://csrconclave.iitism.ac.in/sitemap.xml

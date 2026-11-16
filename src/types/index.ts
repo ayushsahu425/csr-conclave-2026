@@ -86,5 +86,7 @@ export interface AgendaItem {
   type: 'welcome' | 'ceremony' | 'talk' | 'panel' | 'showcase' | 'break' | 'closing';
   speakers: string[];
   description: string;
+  /** Optional bullet points shown under the description. */
+  points?: string[];
   venue?: string;
 }

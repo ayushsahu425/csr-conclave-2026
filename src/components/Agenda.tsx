@@ -20,12 +20,13 @@ const PROGRAMME: AgendaItem[] = [
   {
     id: 'a1',
     time: '10:00 AM - 10:20 AM',
-    title: 'Inaugural Session',
-    session: 'Inaugural Session',
+    title: 'Inauguration',
+    session: 'Inauguration',
     track: null,
     type: 'ceremony',
     speakers: ['Prof. Sukumar Mishra, Director, IIT (ISM) Dhanbad'],
-    description: 'Welcome Address & Institutional Overview.',
+    description: '',
+    points: ['Inauguration of Stalls', 'Welcome Address & Institutional Overview'],
     venue: '',
   },
   {
@@ -69,8 +70,13 @@ const PROGRAMME: AgendaItem[] = [
     track: null,
     type: 'panel',
     speakers: [],
-    description:
-      'Redefining corporate responsibility in a changing world: emerging CSR priorities, innovative and inclusive growth, industry–academia collaboration and long-term impact.',
+    description: 'Redefining Corporate Responsibility in a Changing World.',
+    points: [
+      'Emerging CSR Priorities: addressing social needs through nutrition, early childhood development, sports promotion and community welfare.',
+      'Innovative & Inclusive Growth: supporting digital learning, skill development, modern equipment and sustainable livelihood opportunities.',
+      'Industry–Academia Collaboration: fostering partnerships to develop innovative, research-driven solutions to social and environmental challenges.',
+      'Long-Term Impact: creating lasting community benefits through infrastructure support, essential equipment and need-based development initiatives.',
+    ],
     venue: '',
   },
   {
@@ -269,9 +275,22 @@ export default function Agenda() {
                       <div className="accordion-body" data-open={isOpen}>
                         <div>
                           <div className="border-t border-sand-200 px-5 pb-6 pt-4 md:px-6">
-                            <p className="text-justified text-[15px] leading-relaxed text-ink-soft">
-                              {item.description}
-                            </p>
+                            {item.description && (
+                              <p className="text-justified text-[15px] leading-relaxed text-ink-soft">
+                                {item.description}
+                              </p>
+                            )}
+
+                            {item.points && item.points.length > 0 && (
+                              <ul className={`${item.description ? 'mt-3 ' : ''}space-y-2 text-[15px] leading-relaxed text-ink-soft`}>
+                                {item.points.map((point) => (
+                                  <li key={point} className="flex gap-2.5">
+                                    <span className="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full bg-maroon-500" />
+                                    <span>{point}</span>
+                                  </li>
+                                ))}
+                              </ul>
+                            )}
 
                             {item.speakers.length > 0 && (
                               <div className="mt-4 flex flex-wrap gap-2">
@@ -302,7 +321,7 @@ export default function Agenda() {
                                   window.open(
                                     googleCalendarUrl({
                                       title: item.title,
-                                      description: item.description,
+                                      description: [item.description, ...(item.points ?? [])].filter(Boolean).join(' • '),
                                       ...slotToISO(item.time),
                                     }),
                                     '_blank',

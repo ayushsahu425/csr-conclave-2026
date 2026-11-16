@@ -25,7 +25,7 @@ const CONFIG = {
   EVENT_START_UTC: '20261205T043000Z', // 10:00 IST
   EVENT_END_UTC: '20261205T113000Z', //   17:00 IST
   EVENT_VENUE: 'GJLT, IIT (ISM) Dhanbad, Jharkhand 826004',
-  WEBSITE_URL: 'https://csrconclave.netlify.app',
+  WEBSITE_URL: 'https://csrconclave.iitism.ac.in',
   // Optional: route project-interest leads to the PI as well. Key = project id on the website.
   PROJECT_PI_EMAILS: {
     // 'prj-01': 'pi.name@iitism.ac.in',
