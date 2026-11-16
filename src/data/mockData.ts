@@ -349,7 +349,7 @@ export const PROJECTS_DATA: CSRProject[] = [
       'A health and wellness venture developing formulations for daily supplementation, with a focus on commercial production and building a scalable wellness brand.',
     support: '₹45 lakh',
     supportNote: 'Grant funding',
-    scheduleVII: 'CSR eligibility and applicable category to be verified',
+    // scheduleVII: 'CSR eligibility and applicable category to be verified',
     duration: '12 months',
     proponent: 'Antaka Global Private Limited',
     proponentLocation: 'Jamshedpur, Jharkhand',

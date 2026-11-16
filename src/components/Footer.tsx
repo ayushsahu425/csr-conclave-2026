@@ -15,6 +15,14 @@ const QUICK = [
   ['FAQs', '/#faq'],
 ];
 
+// Footer contacts: name, designation and phone
+const CONTACTS = [
+  { name: 'Prof. Alok Kumar Das', role: 'Convenor', phone: '+91 94711 91234' },
+  { name: 'Prof. Rajeev Upadhyay', role: 'Co-Convenor', phone: '+91 94303 51877' },
+  { name: 'Mr. Mrityunjay Sharma', role: 'Organising Secretary', phone: '+91 82102 72755' },
+  { name: 'Ms. Shrishti Shankar', role: 'Joint Organising Secretary', phone: EVENT.phone },
+];
+
 const SOCIAL = [
   {
     label: 'Instagram',
@@ -100,15 +108,18 @@ export default function Footer({ onOpenRegister }: { onOpenRegister: () => void 
               <Mail className="mt-0.5 h-4 w-4 shrink-0 text-sand-300" />
               <a href={`mailto:${EVENT.email}`} className="hover:text-sand-50">{EVENT.email}</a>
             </li>
-            <li className="flex gap-3">
-              <Phone className="mt-0.5 h-4 w-4 shrink-0 text-sand-300" />
-              <span>
-                <span className="block font-medium text-sand-100">{EVENT.contactPerson}</span>
-                <a href={`tel:${EVENT.phone.replace(/\s/g, '')}`} className="hover:text-sand-50">
-                  {EVENT.phone}
-                </a>
-              </span>
-            </li>
+            {CONTACTS.map((c) => (
+              <li key={c.name} className="flex gap-3">
+                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-sand-300" />
+                <span>
+                  <span className="block font-medium text-sand-100">{c.name}</span>
+                  <span className="block text-xs text-sand-300/80">{c.role}</span>
+                  <a href={`tel:${c.phone.replace(/\s/g, '')}`} className="hover:text-sand-50">
+                    {c.phone}
+                  </a>
+                </span>
+              </li>
+            ))}
           </ul>
         </div>
 
