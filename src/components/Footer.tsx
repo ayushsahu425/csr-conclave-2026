@@ -19,7 +19,7 @@ const QUICK = [
 const CONTACTS = [
   { name: 'Prof. Alok Kumar Das', role: 'Convenor', phone: '+91 94711 91234' },
   { name: 'Prof. Rajeev Upadhyay', role: 'Co-Convenor', phone: '+91 94303 51877' },
-  { name: 'Mr. Mrityunjay Sharma', role: 'Organising Secretary', phone: '+91 82102 72755' },
+  { name: 'Mr. Mritunjay Sharma', role: 'Organising Secretary', phone: '+91 82102 72755' },
   { name: 'Ms. Shrishti Shankar', role: 'Joint Organising Secretary', phone: EVENT.phone },
 ];
 

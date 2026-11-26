@@ -598,7 +598,7 @@ export default function TeamPage() {
               <div className="grid grid-cols-1 gap-3 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-4 xl:gap-4">
                 <OfficialCard member={{ name: 'Prof. Alok Kumar Das',photo: '/speakers/alok-kumar-das.jpeg', role: 'Convenor' }} />
                 <OfficialCard member={{ name: 'Prof. Rajeev Upadhyay',photo: '/team/Rajeev.webp', role: 'Co-Convenor' }} />
-                <OfficialCard member={{ name: 'Mr. Mrityunjay Sharma', role: 'Organizing Secretary',photo: '/team/mrityunjay-sharma.webp' }} />
+                <OfficialCard member={{ name: 'Mr. Mritunjay Sharma', role: 'Organising Secretary',photo: '/team/mrityunjay-sharma.webp' }} />
                 <OfficialCard member={{ name: 'Ms. Shrishti Shankar',photo: '/team/shrishti-shankar.webp', role: 'Joint Organising Secretary' }} />
                 <OfficialCard member={{ name: 'Mr. Ashish Kumar',photo: '/team/ashishsir.webp', role: 'Treasurer' }} />
                 <OfficialCard member={{ name: 'Mr. Mukul Kumar Keshari', photo: '/team/mukulsir.webp', role: 'Assistant Treasurer' }} />
