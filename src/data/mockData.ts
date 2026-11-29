@@ -20,8 +20,8 @@ export const EVENT = {
   shortDate: '05 · 12 · 2026',
   start: '2026-12-05T10:00:00+05:30',
   end: '2026-12-05T17:00:00+05:30',
-  venueName: 'GJLT',
-  venue: 'GJLT, IIT (ISM) Dhanbad',
+  venueName: 'Penman Auditorium',
+  venue: 'Penman Auditorium, IIT (ISM) Dhanbad',
   city: 'Dhanbad, Jharkhand 826004',
   presenter: 'Office of Alumni Affairs Cell / Public Relations Cell, IIT(ISM)',
   address: 'Administrative Block, 1st Floor,Office of Alumni Affairs Cell / Public Relations Cell, IIT (ISM) Dhanbad, Jharkhand 826004',
@@ -29,7 +29,7 @@ export const EVENT = {
   email: 'centenary@iitism.ac.in',
   phone: '+91 77639 74506',
   website: 'https://www.iitism.ac.in',
-  mapsQuery: 'Golden Jubilee Lecture Theatre (GJLT), IIT (ISM) Dhanbad',};
+  mapsQuery: 'Penman Auditorium, IIT (ISM) Dhanbad',};
 
 /* ------------------------------------------------------------------ */
 /* Home                                                                */
@@ -503,7 +503,7 @@ export const FAQS = [
   },
   {
     q: 'Where is the venue?',
-    a: 'The Conclave is planned for GJLT, IIT (ISM) Dhanbad. Dhanbad Junction is about 3 km away. Please see the Venue, Travel and Stay section for information about airports and accommodation.',
+    a: 'The Conclave is planned for Penman Auditorium, IIT (ISM) Dhanbad. Dhanbad Junction is about 3 km away. Please see the Venue, Travel and Stay section for information about airports and accommodation.',
   },
 ];
 
